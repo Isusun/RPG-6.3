@@ -1,0 +1,3 @@
+<!doctype html><meta charset=utf-8><title>風渡り・描画試験</title><h1 id="msg">PixiJS</h1><script src="../vendor/pixi.min.js"></script><script>
+(async()=>{try{let a=new PIXI.Application();await a.init({width:640,height:360,preference:'webgl',preferWebGLVersion:2});document.body.appendChild(a.canvas);a.stage.addChild(new PIXI.Text({text:"風渡りの郵便士",style:{fontFamily:"Yu Mincho",fontSize:43,fill:0xffde87}}));msg.textContent=PIXI.VERSION+' '+a.renderer.gl.getParameter(a.renderer.gl.VERSION)}catch(e){msg.textContent=String(e)}
+fetch('/capture/check.json',{method:'POST',body:JSON.stringify([msg.textContent,navigator.userAgent])})})()</script>
